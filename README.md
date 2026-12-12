@@ -1,2 +1,2 @@
 # Examprep
-App that will help you te get A 
+an App that will help you get A 
